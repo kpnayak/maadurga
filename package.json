@@ -2,11 +2,14 @@
   "name": "react-example",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://kpnayak.github.io/maadurga",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
     "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist -t true",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
   },
@@ -30,6 +33,7 @@
     "@types/three": "^0.185.1",
     "autoprefixer": "^10.4.21",
     "esbuild": "^0.25.0",
+    "gh-pages": "^6.3.0",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.21.0",
     "typescript": "~5.8.2",
