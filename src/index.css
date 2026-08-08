@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #1a0505;
+    color: #f5f2ed;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Cinzel', 'Georgia', serif;
+  }
+}
+
+.bg-immersive-glow {
+  background: radial-gradient(circle at 30% 40%, #4a0404 0%, #1a0505 70%);
+}
+
+.gold-border {
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+}
+
+.immersive-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 1.25rem;
+}
+
+.immersive-card-hover {
+  transition: all 0.3s ease;
+}
+
+.immersive-card-hover:hover {
+  border-color: rgba(212, 175, 55, 0.5);
+  box-shadow: 0 10px 30px rgba(74, 4, 4, 0.5), 0 0 20px rgba(212, 175, 55, 0.2);
+}

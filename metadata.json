@@ -1,0 +1,6 @@
+{
+  "name": "Pundal Durga Puja Mandap",
+  "description": "Official website and admin panel for Pundal Durga Puja Mandap village committee, featuring interactive 3D hero scene, photo memories, scan-to-pay donation, and live committee management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
